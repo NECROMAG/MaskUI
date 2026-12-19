@@ -1,0 +1,2 @@
+# MaskUI
+hide ui
